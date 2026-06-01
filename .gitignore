@@ -1,0 +1,33 @@
+# Environment & secrets — NEVER commit these
+.env
+gcp_creds_application.json
+*_creds*.json
+*credentials*.json
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
